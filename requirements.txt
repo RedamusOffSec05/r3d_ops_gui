@@ -1,0 +1,26 @@
+# R3D_OPS v11.0 — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── required ─────────────────────────────────────────────────────────────────
+# tkinter ships with Python on most platforms.
+# On Ubuntu/Debian: sudo apt install python3-tk
+
+# ── optional: enhanced UI ─────────────────────────────────────────────────────
+customtkinter>=5.2.0          # optional modern widget theme
+tkinterdnd2>=0.3.0            # optional drag-and-drop support
+
+# ── optional: backend scan capabilities ──────────────────────────────────────
+python-nmap>=0.7.1            # nmap binding (requires nmap installed)
+paramiko>=3.3.0               # SSH exploitation / post-exploitation
+requests>=2.31.0              # HTTP scanning
+redis>=5.0.0                  # Redis module
+
+# ── optional: reporting ───────────────────────────────────────────────────────
+openpyxl>=3.1.2               # Excel export
+weasyprint>=60.0              # PDF report generation (requires system libs)
+
+# ── optional: C2 integration ─────────────────────────────────────────────────
+# sliver-py>=0.0.15           # Sliver C2 client (install manually if needed)
+
+# ── optional: OSINT ───────────────────────────────────────────────────────────
+shodan>=1.31.0                # Shodan API
